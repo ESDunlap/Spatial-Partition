@@ -19,6 +19,7 @@ public class Grid
         int numberOfCells = mapWidth / cellSize;
 
         cells = new Soldier[numberOfCells, numberOfCells];
+        Debug.Log(numberOfCells);
     }
 
 

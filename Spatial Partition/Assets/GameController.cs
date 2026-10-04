@@ -71,7 +71,6 @@ public class GameController : MonoBehaviour
 
     void Update() 
     {
-        Debug.Log(Time.deltaTime);
         //Move the enemies
         for (int i = 0; i < enemySoldiers.Count; i++)
         {
@@ -109,7 +108,6 @@ public class GameController : MonoBehaviour
                 friendlySoldiers[i].Move(closestEnemy);
             }
         }
-        Debug.Log(Time.deltaTime);
     }
 
     void OnGUI()
